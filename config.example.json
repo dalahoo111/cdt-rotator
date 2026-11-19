@@ -1,0 +1,40 @@
+{
+  "accounts": {
+    "A": {
+      "name": "Account-A",
+      "ip": "203.0.113.10",
+      "cdt_account_id": 2,
+      "threshold_gb": 188
+    },
+    "B": {
+      "name": "Account-B",
+      "ip": "203.0.113.20",
+      "cdt_account_id": 4,
+      "threshold_gb": 188
+    }
+  },
+  "schedule": [
+    {
+      "account": "A",
+      "start": "06:30"
+    },
+    {
+      "account": "B",
+      "start": "18:30"
+    }
+  ],
+  "ddns": {
+    "name": "relay.example.com",
+    "zone_id": "YOUR_CLOUDFLARE_ZONE_ID",
+    "ttl": 60
+  },
+  "health_ports": [
+    8445
+  ],
+  "poll_interval": 300,
+  "shift_timeout": 600,
+  "overlap_window": 300,
+  "recovery_failover_after": 3,
+  "uptime_push_url": "",
+  "cdt_monitor_db": "/opt/cdt-monitor/data/data.sqlite"
+}

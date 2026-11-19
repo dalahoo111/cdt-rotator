@@ -1,0 +1,14 @@
+[Unit]
+Description=Aliyun CDT Spot Instance Rotation
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/aliyun-rotation.py
+Restart=always
+RestartSec=10
+WorkingDirectory=/var/lib/aliyun-rotation
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+# 真实配置与密钥：绝不入库
+credentials.env
+config.json
+.env
+*.env
+!*.env.example
+# 运行时数据
+state.json
+*.log
+*.db
+*.sqlite*
+# Python
+__pycache__/
+*.pyc
+# 备份
+*.pre-*
+*.bak
